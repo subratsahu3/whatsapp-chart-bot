@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  whatsapp-chart-bot:
+    build: .
+    container_name: whatsapp_bot_24_7
+    restart: always
+    volumes:
+      # Keeps your WhatsApp login session alive across restarts
+      - whatsapp_session:/usr/src/app/.wwebjs_auth
+    env_file:
+      - .env
+
+volumes:
+  whatsapp_session:
