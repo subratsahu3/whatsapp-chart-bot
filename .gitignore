@@ -4,3 +4,8 @@ node_modules/
 test_output.png
 *.png
 .env
+
+# Security & cache hygiene
+__pycache__/
+*.py[cod]
+security-artifacts/
